@@ -1,0 +1,43 @@
+# Binary
+/confluence
+confluence.1
+
+# Environment
+.env
+.env.*
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# IDE / agent harness
+.idea/
+.vscode/
+.claude/
+*.swp
+*.swo
+
+# Generated
+/man/
+/completions/
+
+# Go
+vendor/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.txt
